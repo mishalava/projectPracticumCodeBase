@@ -1,0 +1,314 @@
+{
+  "themes": [
+    {
+      "id": "wedding",
+      "title": "Свадьба",
+      "description": "Торжественная церемония, банкет и тёплый вечер с близкими.",
+      "color": "#efe4ff"
+    },
+    {
+      "id": "birthday",
+      "title": "День рождения",
+      "description": "Весёлый праздник для друзей и семьи любого возраста.",
+      "color": "#ffe8d9"
+    },
+    {
+      "id": "corporate",
+      "title": "Корпоратив",
+      "description": "Праздник для команды: награждение, ужин и развлечения.",
+      "color": "#dce8ff"
+    },
+    {
+      "id": "graduation",
+      "title": "Выпускной",
+      "description": "Яркий вечер в честь окончания учёбы и новых начинаний.",
+      "color": "#e0f3e6"
+    },
+    {
+      "id": "anniversary",
+      "title": "Юбилей",
+      "description": "Тёплый вечер в кругу родных и друзей с красивой программой.",
+      "color": "#ffe1ec"
+    },
+    {
+      "id": "kids",
+      "title": "Детский праздник",
+      "description": "Аниматоры, игры, сладости и море положительных эмоций.",
+      "color": "#fff4cc"
+    }
+  ],
+  "venues": [
+    {
+      "id": "pizzeria",
+      "title": "Пиццерия «Маргарита»",
+      "description": "Уютная пиццерия в центре города с открытой кухней.",
+      "address": "ул. Ленина, 12",
+      "color": "#ffe3d6"
+    },
+    {
+      "id": "seasons",
+      "title": "Ресторан «Времена года»",
+      "description": "Ресторан с банкетными залами и собственной кондитерской.",
+      "address": "пр. Мира, 45",
+      "color": "#e2edff"
+    },
+    {
+      "id": "loft",
+      "title": "Лофт «Пространство»",
+      "description": "Светлый лофт с панорамными окнами для любых форматов.",
+      "address": "ул. Заводская, 7",
+      "color": "#e8e2d8"
+    },
+    {
+      "id": "pines",
+      "title": "Загородный клуб «Сосны»",
+      "description": "Площадка на природе: банкетный зал, терраса и беседки.",
+      "address": "Сосновый бор, 3",
+      "color": "#dff2e1"
+    },
+    {
+      "id": "romashka",
+      "title": "Кафе «Ромашка»",
+      "description": "Камерное кафе для небольших семейных событий.",
+      "address": "ул. Садовая, 21",
+      "color": "#fff3cf"
+    }
+  ],
+  "halls": [
+    {
+      "id": "pizzeria-main",
+      "venueId": "pizzeria",
+      "title": "Основной зал",
+      "capacity": 30,
+      "pricePerHour": 1000
+    },
+    {
+      "id": "pizzeria-vip",
+      "venueId": "pizzeria",
+      "title": "VIP-зал",
+      "capacity": 12,
+      "pricePerHour": 1500
+    },
+    {
+      "id": "seasons-big",
+      "venueId": "seasons",
+      "title": "Большой зал",
+      "capacity": 60,
+      "pricePerHour": 2000
+    },
+    {
+      "id": "seasons-small",
+      "venueId": "seasons",
+      "title": "Малый зал",
+      "capacity": 24,
+      "pricePerHour": 1400
+    },
+    {
+      "id": "seasons-terrace",
+      "venueId": "seasons",
+      "title": "Терраса",
+      "capacity": 40,
+      "pricePerHour": 1800
+    },
+    {
+      "id": "loft-full",
+      "venueId": "loft",
+      "title": "Лофт целиком",
+      "capacity": 50,
+      "pricePerHour": 2500
+    },
+    {
+      "id": "loft-studio",
+      "venueId": "loft",
+      "title": "Студия",
+      "capacity": 20,
+      "pricePerHour": 1200
+    },
+    {
+      "id": "pines-banquet",
+      "venueId": "pines",
+      "title": "Банкетный зал",
+      "capacity": 80,
+      "pricePerHour": 3000
+    },
+    {
+      "id": "pines-gazebo",
+      "venueId": "pines",
+      "title": "Беседка",
+      "capacity": 25,
+      "pricePerHour": 1000
+    },
+    {
+      "id": "romashka-main",
+      "venueId": "romashka",
+      "title": "Основной зал",
+      "capacity": 20,
+      "pricePerHour": 800
+    },
+    {
+      "id": "romashka-veranda",
+      "venueId": "romashka",
+      "title": "Веранда",
+      "capacity": 16,
+      "pricePerHour": 900
+    }
+  ],
+  "hosts": [
+    {
+      "id": "host-nagiev",
+      "type": "host",
+      "name": "Дмитрий Нагиев",
+      "description": "Харизматичный ведущий с чувством юмора.",
+      "pricePerHour": 3000
+    },
+    {
+      "id": "host-smirnova",
+      "type": "host",
+      "name": "Анна Смирнова",
+      "description": "Тёплая и энергичная ведущая, легко находит контакт с гостями.",
+      "pricePerHour": 2500
+    },
+    {
+      "id": "host-orlov",
+      "type": "host",
+      "name": "Максим Орлов",
+      "description": "Импровизация, интерактивы и отличное настроение.",
+      "pricePerHour": 2800
+    },
+    {
+      "id": "host-lebedeva",
+      "type": "host",
+      "name": "Екатерина Лебедева",
+      "description": "Ведущая детских и семейных праздников.",
+      "pricePerHour": 2000
+    },
+    {
+      "id": "dj-smash",
+      "type": "dj",
+      "name": "DJ Smash",
+      "description": "Энергичные сеты для танцевальных форматов.",
+      "pricePerHour": 2000
+    },
+    {
+      "id": "dj-mira",
+      "type": "dj",
+      "name": "DJ Mira",
+      "description": "Лёгкий фон для ужина и танцевальные хиты ближе к вечеру.",
+      "pricePerHour": 1500
+    },
+    {
+      "id": "dj-proton",
+      "type": "dj",
+      "name": "DJ Proton",
+      "description": "Клубная музыка и яркие световые эффекты.",
+      "pricePerHour": 1800
+    },
+    {
+      "id": "dj-lana",
+      "type": "dj",
+      "name": "DJ Lana",
+      "description": "Ретро-хиты и современные композиции в одном сете.",
+      "pricePerHour": 1700
+    }
+  ],
+  "meals": [
+    {
+      "id": "bruschetta",
+      "title": "Брускетта с томатами",
+      "price": 250
+    },
+    {
+      "id": "cheese",
+      "title": "Сырная тарелка",
+      "price": 450
+    },
+    {
+      "id": "salad",
+      "title": "Овощной салат",
+      "price": 200
+    },
+    {
+      "id": "caviar",
+      "title": "Тарталетки с икрой",
+      "price": 350
+    },
+    {
+      "id": "burgers",
+      "title": "Мини-бургеры",
+      "price": 300
+    },
+    {
+      "id": "fruit",
+      "title": "Фруктовая нарезка",
+      "price": 280
+    },
+    {
+      "id": "salmon",
+      "title": "Канапе с лососем",
+      "price": 320
+    },
+    {
+      "id": "dessert",
+      "title": "Десертная тарелка",
+      "price": 260
+    }
+  ],
+  "music": [
+    {
+      "id": "wedding-playlist",
+      "title": "Свадебный плейлист",
+      "description": "Сборник самых зажигательных песен для вашей свадьбы.",
+      "price": 1500
+    },
+    {
+      "id": "lounge",
+      "title": "Вечерний лаунж",
+      "description": "Спокойная музыка для ужина и общения.",
+      "price": 1200
+    },
+    {
+      "id": "retro",
+      "title": "Ретро-хиты",
+      "description": "Песни 80-х и 90-х, которые знают все.",
+      "price": 1300
+    },
+    {
+      "id": "pop",
+      "title": "Современный поп",
+      "description": "Актуальные хиты для энергичной вечеринки.",
+      "price": 1400
+    },
+    {
+      "id": "jazz",
+      "title": "Джаз и блюз",
+      "description": "Живая атмосфера и мягкие импровизации.",
+      "price": 1600
+    }
+  ],
+  "seatings": [
+    {
+      "id": "u-shape",
+      "title": "П-образная расстановка",
+      "subtitle": "(Квадратные столы)",
+      "capacity": 11
+    },
+    {
+      "id": "rows",
+      "title": "Ряды столов",
+      "subtitle": "(Классическая рассадка)",
+      "capacity": 24
+    },
+    {
+      "id": "islands",
+      "title": "Островки",
+      "subtitle": "(Отдельные столы)",
+      "capacity": 16
+    },
+    {
+      "id": "long-tables",
+      "title": "Длинные столы",
+      "subtitle": "(Два длинных стола)",
+      "capacity": 14
+    }
+  ]
+}
